@@ -7,6 +7,7 @@
     * Categorical/Nominal scale : Variables that don't have magnitude and direction Ex - color
     * Ordinal scale : Variables that have only direction but not magnitude Ex - Grades
     * Interval scale : Variables that have both magnitude and direction but all operations cannot be performed Ex - shoe  size , tempearture
+* Central tendency for data set - Mean , Median , Mode
  
 
 ### References
