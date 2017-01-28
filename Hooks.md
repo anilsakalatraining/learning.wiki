@@ -1,7 +1,7 @@
 ### Data science
 * What is required to become data scientist
 * What is smart city
-* Data representation : 
+* **Data representation** : 
   Object data is represented using variables and vales . There are 4 types of variables
 
 ### References
