@@ -3,8 +3,8 @@
 * What is smart city
 * **Data representation** : 
   Object data is represented using variables and vales. There are 4 types of variables
-    * Variables that have magnitude and direction
-    * Categorical / Variables that don't have magnitude and direction
+    * Ratio scale : Variables that have magnitude and direction
+    * Categorical/Nominal scale : Variables that don't have magnitude and direction
     * Variables that have only direction but not magnitude
     * Variables that have both magnitude and direction but all operations cannot be performed 
  
