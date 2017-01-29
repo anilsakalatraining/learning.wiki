@@ -3,11 +3,12 @@
 * What is smart city
 * **Data representation** : 
   Object data is represented using variables and vales. There are 4 types of variables
-    * Ratio scale : Variables that have magnitude and direction Ex - weight , height
+    * Ratio scale / Scale: Variables that have magnitude and direction Ex - weight , height
     * Categorical/Nominal scale : Variables that don't have magnitude and direction Ex - color
     * Ordinal scale : Variables that have only direction but not magnitude Ex - Grades
     * Interval scale : Variables that have both magnitude and direction but all operations cannot be performed Ex - shoe  size , tempearture
 * Central tendency for data set - Mean , Median , Mode
+* Tools for data analysis - SAS , SPSS , STATISTICA ,Rattle / R-DAta miner
  
 
 ### References
