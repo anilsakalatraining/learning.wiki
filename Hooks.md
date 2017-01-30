@@ -62,7 +62,7 @@
 * Sqoop - Loads data from database to HDFS
 * Flume - Loads data to database
 * HDFS in detail - Data is split and distributed , mutiple copies are maintained , Name Node tracks everything
-* NFS and Duplicate name node avoids risk
+* NFS and stand by name node avoids risk
 * Provides entire ecosystem for you to work on  
 
 ### References
