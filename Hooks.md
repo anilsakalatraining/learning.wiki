@@ -21,4 +21,10 @@
 
 ### MongoDb
 * Install - mongod , mongo , location of data files
-* 
+* db , collections , document > MongoDB structure
+* db > Display current db
+* use hockey > use hockey db
+* db.players.insert({})
+* db.players.insert([ {} , {} , {}])
+* db.players.find()
+* db.players.find().pretty()
