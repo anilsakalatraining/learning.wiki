@@ -29,3 +29,8 @@
 * db.players.find()
 * db.players.find().pretty()
 * show colletions
+
+***
+
+* There is no transaction management in mongo db
+* Mongoose is another layer on mongo db that adds data validation
