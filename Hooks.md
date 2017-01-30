@@ -20,5 +20,5 @@
 ***
 
 ### MongoDb
-* Install - mongod , mongo
+* Install - mongod , mongo , location of data files
 * 
