@@ -64,6 +64,6 @@
 * HDFS in detail - Data is split and distributed , mutiple copies are maintained , Name Node tracks everything
 * NFS and Duplicate name node avoids risk  
 
-* References
+# References
 
 * https://www.youtube.com/watch?v=DEQNknALf_8&list=PLAwxTw4SYaPkXJ6LAV96gH8yxIfGaN3H-
