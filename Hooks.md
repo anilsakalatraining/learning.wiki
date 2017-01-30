@@ -34,3 +34,9 @@
 
 * There is no transaction management in mongo db
 * Mongoose is another layer on mongo db that adds data validation
+
+***
+
+### Node Server
+
+* Node vs Tomcat server : Tomcat is mutli threaded web server and node is single threaded web server 
