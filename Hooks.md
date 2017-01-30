@@ -29,11 +29,13 @@
 * db.players.find()
 * db.players.find().pretty()
 * show colletions
+
 * **Advantages**
 * Schemaless and can be changed frequently
 * Scales easily
 * Makes use of JSON
 * NOSQl
+
 * **Disadvantages**
 * Cannot do sql joins
 * No ACID transactions
