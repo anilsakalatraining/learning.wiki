@@ -50,3 +50,9 @@
 ### Node Server
 
 * Node vs Tomcat server : Tomcat is mutli threaded web server and node is single threaded web server 
+
+### Hadoop and Map Reduce
+
+* References
+
+* https://www.youtube.com/watch?v=DEQNknALf_8&list=PLAwxTw4SYaPkXJ6LAV96gH8yxIfGaN3H-
