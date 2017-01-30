@@ -28,3 +28,4 @@
 * db.players.insert([ {} , {} , {}])
 * db.players.find()
 * db.players.find().pretty()
+* show colletions
