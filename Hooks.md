@@ -1,4 +1,4 @@
-### Data science
+## Data science
 * What is required to become data scientist
 * What is smart city
 * **Data representation** : 
@@ -19,7 +19,7 @@
 
 ***
 
-### MongoDb
+## MongoDb
 * Install - mongod , mongo , location of data files
 * db , collections , document > MongoDB structure
 * db > Display current db
@@ -47,11 +47,11 @@
 
 ***
 
-### Node Server
+## Node
 
 * Node vs Tomcat server : Tomcat is mutli threaded web server and node is single threaded web server 
 
-### Hadoop and Map Reduce
+## Hadoop and Map Reduce
 
 * Hadoop is different from oracle in three ways - Volume , Variety , Velocity
 * Hadoop ecosystem - HDFS , MAP reduce , Impala , Hive , Pig , Sqoop , Flume , Hbase
@@ -64,6 +64,6 @@
 * HDFS in detail - Data is split and distributed , mutiple copies are maintained , Name Node tracks everything
 * NFS and Duplicate name node avoids risk  
 
-# References
+### References
 
 * https://www.youtube.com/watch?v=DEQNknALf_8&list=PLAwxTw4SYaPkXJ6LAV96gH8yxIfGaN3H-
