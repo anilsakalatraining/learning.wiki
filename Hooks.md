@@ -61,7 +61,8 @@
 * Hive/Pig - SQL that converts to map reduce 
 * Sqoop - Loads data from database to HDFS
 * Flume - Loads data to database
-* HDFS in detail - Data is split and distributed , mutiple copies are maintained , Name Node tracks everything 
+* HDFS in detail - Data is split and distributed , mutiple copies are maintained , Name Node tracks everything
+* NFS and Duplicate name node avoids risk  
 
 * References
 
