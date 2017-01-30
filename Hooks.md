@@ -18,3 +18,7 @@
 * https://www.youtube.com/watch?v=Cgm3r-G0cMQ&list=PLAwxTw4SYaPk41og7PER4HBpGciPw6n3x
 
 ***
+
+### MongoDb
+* Install - mongod , mongo
+* 
