@@ -1,5 +1,3 @@
-### Course Contents
-
 ### Prerequisites
 
 * import html - https://www.html5rocks.com/en/tutorials/webcomponents/imports/
