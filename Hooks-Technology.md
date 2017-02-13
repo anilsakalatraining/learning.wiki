@@ -2,7 +2,8 @@
 * LDAP is similar to telephone directory that stores lot of data and can be retrieved easily
 * LDAP can be visualized as hirearchy of nodes
 * Each node represented an entry in LDAP with key value pairs of data . Every node has either dc (domain component) , ou (organizational unit ) , cn(common name) , c (country name)
-* Every entry looks like this - 
+* Every entry looks like this -
+ 
   dn: o=TUDelft, c=NL
 
   objectclass: organization
