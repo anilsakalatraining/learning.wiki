@@ -6,4 +6,8 @@
 * Good things happen when a talented sales person with a potential solution gets in front of a prospective customer
 * In house coaching and mentoring sales group is very important
 
- #### Top reasons for sales failure 
+ #### Top reasons for sales failure
+
+* They are new to sales . Many sales guys are never involved in new business development
+* Waiting , Priosners of hope , Pretend to make calls , Sales call without proper plan , Focused on existing accounts and not on new business , busy being good citizen , not owning sales process , calendar is busy with other events 
+* Cannot tell sales story , Wrong tragets , Late to party , negative attitude ,  Less EQ , Stopped learning , Some are not built to suceed in sales 
