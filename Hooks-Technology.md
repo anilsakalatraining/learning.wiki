@@ -1,3 +1,7 @@
+## LDAP
+* LDAP is similar to telephone directory that stores lot of data and can be retrieved easily
+* 
+
 ## Data science
 * What is required to become data scientist
 * What is smart city
