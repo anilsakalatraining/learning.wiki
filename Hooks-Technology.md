@@ -6,6 +6,13 @@
   [Entry in LDAP](https://s3.amazonaws.com/media-p.slid.es/uploads/651613/images/3488709/img1.PNG)
 * 'dn' means distinguished name 
 
+### LDAP resources 
+* https://www.netiq.com/documentation/cloudmanager1/pso26_admin/data/bo9h63v.html
+* http://www.zytrax.com/books/ldap/ch11/groups.html
+* http://stackoverflow.com/questions/18756688/what-are-cn-ou-dc-in-an-ldap-search
+* https://www.youtube.com/watch?v=GSP2Xzl6ncc
+* https://www.youtube.com/watch?v=GtFJ8et-l7A
+* https://www.youtube.com/watch?v=DM_UQVVVtoY
 
 ## Data science
 * What is required to become data scientist
