@@ -6,8 +6,7 @@
 * Good things happen when a talented sales person with a potential solution gets in front of a prospective customer
 * In house coaching and mentoring sales group is very important
 
-
- #### Top reasons for sales failure
+## Top reasons for sales failure
 
 ***
 
