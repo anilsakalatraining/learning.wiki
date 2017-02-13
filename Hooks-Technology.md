@@ -3,9 +3,7 @@
 * LDAP can be visualized as hirearchy of nodes
 * Each node represented an entry in LDAP with key value pairs of data . Every node has either dc (domain component) , ou (organizational unit ) , cn(common name) , c (country name)
 * Every entry looks like this -
-  
-  
-
+  [Entry in LDAP](https://s3.amazonaws.com/media-p.slid.es/uploads/651613/images/3488709/img1.PNG)
 * 'dn' means distinguished name 
 
 
