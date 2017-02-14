@@ -15,6 +15,6 @@ Bower
 
 
 
-## Topics to be covered
+### Topics to be covered
 
 
