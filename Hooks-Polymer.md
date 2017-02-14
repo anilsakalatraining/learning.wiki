@@ -18,5 +18,7 @@ Bower
 ### Topics to be covered
 
 * What is node ?
-* 
+* What is node package manager ?
+* What is bower and how to manage dependencies using bower?
+* How to include html in another html page.
 
