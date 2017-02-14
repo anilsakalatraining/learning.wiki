@@ -17,4 +17,6 @@ Bower
 
 ### Topics to be covered
 
+* What is node ?
+* 
 
