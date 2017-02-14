@@ -20,5 +20,8 @@ Bower
 * What is node ?
 * What is node package manager ?
 * What is bower and how to manage dependencies using bower?
-* How to include html in another html page.
+* How to include html in another html page and its use 
+* Install polymer
+* Create a simple example and explore in depth looking at view source
+* 
 
