@@ -8,7 +8,7 @@
   * What is employee engagement 
     * The secret behind most successful companies is to have engaged employees
     * Engaged employees are those employees who work as if they are owners of the project .They are the most commited employees who support the vision and mission of the organization
-    * 
+    * Motivating employees and engaging them are distinct concepts
   * Advantages of employee engagement
   * Who is responsible for employee engagement
 
