@@ -14,10 +14,9 @@
   * Trust
 
 * Disengaging factors
-  * Business philosophy in managing people
+  * Business philosophy
   * Internal vs External motivation
   * Performance reviews
-  * 
   * Hiring philosophy
   * Pay philosophy
   * HR policies
