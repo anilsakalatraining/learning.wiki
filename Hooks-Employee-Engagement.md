@@ -1,1 +1,1 @@
-# Managers guide for managing people (Employee Engagement)
+# Manager's guide for managing people (Employee Engagement)
