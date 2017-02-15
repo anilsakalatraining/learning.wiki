@@ -10,7 +10,7 @@
   * Expectations
   * Recognition
   * Supportive feedback 
-  * Feedback Cycles
+  * Feedback Cycle - Modern way to manage people
   * Empowering 
   * Partnering
   * Trust
@@ -27,5 +27,5 @@
   * Negative rewards
   * Changing manager / Promoting wrong person
 
-* Conclusion
+* Wrap-Up, Final Thoughts
   * How do you measure employee engagement
