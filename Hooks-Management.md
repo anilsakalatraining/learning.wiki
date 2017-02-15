@@ -22,10 +22,10 @@
 
 ## Simple framework for developing new business
 
-* This framework assumes that there is problems with sales and not with companies responsibility
-* Select targets
-* Create & Deploy weapons
-* Plan and execute attack 
+* This framework assumes that there is problems with sales and not with companies responsibility - 
+  * Select targets
+  * Create & Deploy weapons
+  * Plan and execute attack 
 
 
 
