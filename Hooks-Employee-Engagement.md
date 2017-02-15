@@ -5,7 +5,6 @@
     * Attrition
     * Lack of motivation
     * Performance review
-    * Retaining Employees
   * What is employee engagement 
   * Advantages of employee engagement
   * Who is responsible for employee engagement
