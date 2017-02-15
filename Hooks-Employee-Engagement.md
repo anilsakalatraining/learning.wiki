@@ -3,7 +3,7 @@
 * Introduction
   * Manager's common problems
     * Attrition
-    * Lack of motivation
+    * Lack of motivation - Psychology and science behind employee motivation
     * Performance review
   * What is employee engagement 
   * Advantages of employee engagement
@@ -11,6 +11,7 @@
 
 * Elements of Employee Engagement 
   * Expectations
+    * Most of the new employees are excited about new job and they want that there new team is expecting from guys . Unfortunately in most of the cases they are no expectation set for them and they fail to understand expectations . 
   * Recognition
   * Supportive feedback 
   * Feedback Cycle - Modern way to manage people
