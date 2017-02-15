@@ -18,7 +18,14 @@
 * Low view of sales
 * Less focus on main job . Sales team is expected to focus on multiple things like keeping current customers happy . 10 to 15 % of sales team has to focus on main job 
 * Poor compensation plans . Underachievers get over paid and top performers get less paid 
-* Mistrust , micromanagement 
+* Mistrust , micromanagement
+
+## Simple framework for developing new business
+
+* This framework assumes that there is problems with sales and not with companies responsibility
+* Select targets
+* Create & Deploy weapons
+* Plan and execute attack 
 
 
 
