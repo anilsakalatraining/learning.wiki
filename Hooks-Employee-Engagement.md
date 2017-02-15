@@ -19,6 +19,7 @@
   * Business philosophy
   * Performance reviews
   * Hiring philosophy
+  * Wrong managers
   * Pay philosophy
   * HR policies
   * Work environment
