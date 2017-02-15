@@ -6,7 +6,7 @@
   * Advantages of employee engagement
   * Who is responsible for employee engagement
 
-* Fundamentals of employee engagement 
+* Elements of Employee Engagement 
   * Expectations
   * Recognition
   * Supportive feedback 
@@ -15,7 +15,7 @@
   * Partnering
   * Trust
 
-* Disengaging factors
+* Disengaging Factors
   * Business philosophy
   * Performance reviews
   * Hiring philosophy
