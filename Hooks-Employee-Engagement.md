@@ -2,9 +2,22 @@
 * Common problems for managers
 * What is employee engagement 
 * Advantages of employee engagement
-* Fundamental principles to engage team members - 
+* Who is responsible for employee engagement
+
+* Fundamentals of employee engagement 
   * Expectations
   * Recognition
   * Supportive feedback 
-  * Myth of performance reviews
   * Feedback Cycles
+  * Empowering 
+  * Partnering
+  * Trust
+
+* Disengaging factors
+  * Performance reviews
+  * Business philosophy in managing people
+  * Hiring philosophy
+  * Pay philosophy
+  * HR policies
+  * Work environment
+
