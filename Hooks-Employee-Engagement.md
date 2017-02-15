@@ -15,10 +15,13 @@
 
 * Disengaging factors
   * Business philosophy
-  * Internal vs External motivation
   * Performance reviews
   * Hiring philosophy
   * Pay philosophy
   * HR policies
   * Work environment
+  * Micromanagement
+  * Ranking employees
+  * Negative rewards
+  * Changing manager / Promoting wrong person
 
