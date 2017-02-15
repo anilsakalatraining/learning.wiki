@@ -6,6 +6,9 @@
     * Lack of motivation - Psychology and science behind employee motivation
     * Performance review
   * What is employee engagement 
+    * The secret behind most successful companies is to have engaged employees
+    * Engaged employees are those employees who work as if they are owners of the project .They are the most commited employees who support the vision and mission of the organization
+    * 
   * Advantages of employee engagement
   * Who is responsible for employee engagement
 
