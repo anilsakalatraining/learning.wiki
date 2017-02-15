@@ -1,7 +1,7 @@
 # Manager's guide for managing people (Employee Engagement)
 
 * Introduction
-  * Manager's common problem
+  * Manager's common problems
   * What is employee engagement 
   * Advantages of employee engagement
   * Who is responsible for employee engagement
@@ -27,3 +27,4 @@
   * Negative rewards
   * Changing manager / Promoting wrong person
 
+* Conclusion
