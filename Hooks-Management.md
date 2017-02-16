@@ -25,7 +25,15 @@
 * This framework assumes that there is problems with sales and not with companies responsibility - 
   * Select targets
   * Create & Deploy weapons
-  * Plan and execute attack 
+  * Plan and execute attack
+
+## Selecting targets
+
+* How closely does the profile of your “best accounts” align with the profile of the target accounts on your prospect list?
+* What must be done to ensure your target list is finite, focused, written, and workable?
+* If managing an existing book of business or territory, how can you better segment the accounts to ensure a focus on customers who can most greatly impact results?
+* Which resources can you more effectively utilize to identify strategic target accounts?
+* What would it take for you to get excited about targeting contacts higher up in your accounts?
 
 
 
