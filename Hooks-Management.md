@@ -35,6 +35,30 @@
 * Which resources can you more effectively utilize to identify strategic target accounts?
 * What would it take for you to get excited about targeting contacts higher up in your accounts?
 
+## Sales weapon
+
+* Every salesperson must be armed with the necessary weapons and then become proficient at firing those weapons at target accounts. That is how we win the sales battle.
+* Sales story
+* Networking
+* Social Media
+* E-Mail
+* The proactive telephone call
+* Voice mail
+* Traditional printing
+* Digital marketing
+* White papers and industry experts
+* The initial face to face sales call
+* Probing questions
+* Case studies
+* Samples and demos
+* Trade shows
+* Facility tours
+* Team selling 
+* Entertainment
+* Presentations
+* Proposals 
+* References
+
 ## Sales Story
 
 * This is the most important weapom in sales 
