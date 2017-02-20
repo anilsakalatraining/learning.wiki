@@ -40,7 +40,11 @@
 * This is the most important weapom in sales 
 * A compelling , differentiating client focused story is important
 * Most of the companies don't have effective sales story
-* 
+* Some companies cook up false sales story that is not effective . It creates a demotivating situation for sales person .
+* Your sales story is not you . What you can do for them is important
+* Narrating your story with passion and affection can make a difference
+* In your sales story differentiation is the key . Differentiation gets people to listen. It’s what breaks through the cacophony of inbound messages prospects receive every day
+* A premium price requires a premium story
 
 
 
