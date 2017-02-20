@@ -35,6 +35,13 @@
 * Which resources can you more effectively utilize to identify strategic target accounts?
 * What would it take for you to get excited about targeting contacts higher up in your accounts?
 
+## Sales Story
+
+* This is the most important weapom in sales 
+* A compelling , differentiating client focused story is important
+* Most of the companies don't have effective sales story
+* 
+
 
 
 
