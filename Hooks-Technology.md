@@ -3,10 +3,10 @@
 * Data is stored in hardware . Calculations are done at temp memory and pushed to main memory
 * There are two operations that we can perform on data
 * Read -  Reads memory state
-* Write - Changes memory state from one state to other state . These are called race conditions.
+* Write - Changes memory state from one state to other state . 
 * Read1 - Read2 > No issues
 * Write1 - Write2
-    * Write1 assumes it is changing state from A to B and writer2 assumes it is changing state from A to C. In reality change happens from A to B to C or A to C to B . This creates more problems when changing state depends on previous state
+    * Write1 assumes it is changing state from A to B and writer2 assumes it is changing state from A to C. In reality change happens from A to B to C or A to C to B . This creates more problems when changing state depends on previous state .These are called race conditions.
 * Read1 - Write1 > You will be reading an intermediate state 
 
 ### Techniques to overcome problems
