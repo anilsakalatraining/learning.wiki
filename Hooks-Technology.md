@@ -1,3 +1,24 @@
+## Concurrency
+
+Data is stored in hardware . Calculations are done at temp memory and pushed to main memory
+There are two operations that we can perform on data
+Read -  Reads memory state
+Write - Changes memory state from one state to other state . These are called race conditions.
+Read1 - Read2 > No issues
+Write1 - Write2 > Write1 assumes it is changing state from A to B and writer2 assumes it is changing state from A to c . 
+				  In reality change happens from A to B to C or A to C to B . This creates more problems when changing state depends on previous state
+Read1 - Write1 > You will be reading an intermediate state 
+
+Techniques to overcome problems
+1) Put them in queue
+2) Semaphores > Operations on semaphores are atomic
+3) Semaphores can be attained by retry logic which can lead to starvation 
+4) Better way to obtain sempahores is using semaphore queue
+5) Circualr wait / deadlock scenario . Overcome this by ordering the sempahores access
+6) You can maintain more than one semaphore for a piece of data to manage both read and write operations to increase performance 
+  
+https://www.safaribooksonline.com/library/view/how-software-works/9781457189968/ch08.html
+
 ## LDAP
 * LDAP is similar to telephone directory that stores lot of data and can be retrieved easily
 * LDAP can be visualized as hirearchy of nodes
