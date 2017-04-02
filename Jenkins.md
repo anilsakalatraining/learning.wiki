@@ -6,4 +6,10 @@
 *    Stage 4 - CI tool with immediate feedback on build , test  , quality and deploy to dev / staging env
 *    Stage 5 - CI tool with immediate feebaach on build , test ,  quality and deploy to prod env
 
+
+### Architecture
+* Node - Custer of machine
+* Master node - Master jenkins
+* Slave node - Slave jenkins
+
  
