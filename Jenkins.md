@@ -11,5 +11,13 @@
 * Node - Custer of machine
 * Master node - Master jenkins
 * Slave node - Slave jenkins
+* Master node delegates work to slave node
+* Ecah node will executor jobs . No of jobs that can be run parllely on that machine
+
+### Install
+
+* Install Java
+* Install war file
+* Go to dashbord to see jobs , queue jobs , executors , 
 
  
