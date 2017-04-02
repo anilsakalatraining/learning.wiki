@@ -1,1 +1,9 @@
-,
+*** All development practices you must have continuous integration . There are 5 stages**
+    * Stage 0 - No CI tool
+    * Stage 1 - CI tool nightly feedback on build , test
+    * Stage 2 - CI tool with immediate feedback on build , test 
+    * Stage 3 - CI tool with Immediate feedback on build , test , quality
+    * Stage 4 - CI tool with immediate feedback on build , test  , quality and deploy to dev / staging env
+    * Stage 5 - CI tool with immediate feebaach on build , test ,  quality and deploy to prod env
+*
+ 
